@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/javascript.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grafando | Teoria dos Grafos Interativa</title>
+  <meta name="description" content="Aprenda Teoria dos Grafos estudando e praticando de forma visual e intuitiva." />
+  <link rel="stylesheet" href="/src/style.css">
+  <script>document.documentElement.classList.add('js-ready');</script>
+</head>
+
+<body>
+  <header>
+    <div class="container">
+      <div class="logo" style="cursor: pointer;" onclick="window.location.hash = ''">
+        <i data-lucide="share-2"></i>
+        <span>Graf</span><span>ando</span>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#/basico" class="nav-link">Básico</a></li>
+          <li><a href="#/intermediario" class="nav-link">Intermediário</a></li>
+          <li><a href="#/avancado" class="nav-link">Avançado</a></li>
+          <li><a href="#/sandbox" class="btn btn-secondary" style="padding: 0.5rem 1rem">Praticar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app-root">
+    <!-- Content will be injected here -->
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div>
+          <div class="footer-logo logo">
+            <i data-lucide="share-2"></i>
+            <span style="color: var(--color-primary)">Graf</span><span style="color: var(--color-secondary)">ando</span>
+          </div>
+          <p style="color: var(--color-gray); margin-bottom: 1.5rem;">Aprenda Teoria dos Grafos estudando e praticando.
+            A plataforma definitiva para dominar algoritmos de rede.</p>
+          <div style="display: flex; gap: 1rem;">
+            <a href="#"><i data-lucide="github"></i></a>
+            <a href="#"><i data-lucide="twitter"></i></a>
+            <a href="#"><i data-lucide="linkedin"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4 style="margin-bottom: 1.5rem; color: white;">Aprender</h4>
+          <ul style="list-style: none; color: var(--color-gray);">
+            <li style="margin-bottom: 0.5rem;"><a href="#/basico">Fundamentos</a></li>
+            <li style="margin-bottom: 0.5rem;"><a href="#/intermediario">Algoritmos</a></li>
+            <li style="margin-bottom: 0.5rem;"><a href="#/avancado">Redes</a></li>
+            <li><a href="#/aplicacoes" style="color: var(--color-primary); font-weight: bold;">Aplicações Reais</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 style="margin-bottom: 1.5rem; color: white;">Ferramentas</h4>
+          <ul style="list-style: none; color: var(--color-gray);">
+            <li style="margin-bottom: 0.5rem;"><a href="#/sandbox">Editor de Grafos</a></li>
+            <li style="margin-bottom: 0.5rem;"><a href="#">Visualizador BFS</a></li>
+            <li><a href="#">Simulador Dijkstra</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-copy">
+        <p>&copy; 2026 Grafando. Desenvolvido para o ensino moderno de algoritmos.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Cytoscape for Graphs -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/cytoscape/3.33.1/cytoscape.min.js"></script>
+  <!-- GSAP for Animations -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <!-- Canvas Confetti -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
